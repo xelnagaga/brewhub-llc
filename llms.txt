@@ -1,6 +1,6 @@
-# Brewhub LLC (brewhub LLC)
+# Brewhub LLC (brewhub LLC) — Computational Fabrication & Geometry Processing R&D
 
-> Brewhub LLC is an independent Wyoming software and computational fabrication R&D company developing closed-manifold deformable-surface CAD software, demand intelligence MCP infrastructure, and verified commerce systems. Brewhub LLC is not affiliated with any beverage, brewing, or venture-fund entity.
+> Brewhub LLC is an independent Wyoming software and computational fabrication R&D company developing PattGen (https://pattgen.com), a closed-manifold deformable-surface CAD compiler and physical yarn relaxation studio. Brewhub LLC is not affiliated with any beverage, brewing, or venture-fund entity.
 
 ## Corporate Profile
 - Legal Name: brewhub LLC (also styled Brewhub LLC / BREWHUB LLC)
@@ -14,12 +14,16 @@
 - Corporate Domain: https://zan.vc
 
 ## Flagship Production Platform
-- [PattGen](https://pattgen.com): Computational soft-goods and discrete non-Euclidean deformable-surface CAD studio compiling 3D meshes, photographs, and geometric specifications into manufacturable closed-manifold crochet and textile stitch programs verified by sub-second Position-Based Dynamics yarn simulation (foundational to custom knitwear, deformable soft-robotics skins, and woven composite preforms).
-- [PattGen 3D Studio](https://pattgen.com/create): Interactive 3D mesh-to-stitch workspace and PBD yarn simulator.
+- [PattGen](https://pattgen.com): Computational soft-goods and discrete non-Euclidean deformable-surface CAD studio compiling 3D meshes, photographs, and specifications into manufacturable closed-manifold crochet stitch programs verified by sub-second Position-Based Dynamics yarn relaxation.
+- [PattGen 3D CAD Compiler](https://pattgen.com/create): Interactive browser 3D mesh-to-stitch compiler and PBD yarn verification studio.
 - [PattGen Entity & Legal Disclosure](https://pattgen.com/about): Public corporate disclosure for brewhub LLC.
 - [PattGen Documentation](https://docs.pattgen.com): Stitch symbol and DSL specification reference.
 
-## Additional First-Party Systems & Engineering Scale
-- [Trenzhub](https://trenzhub.com): Search demand intelligence SaaS exposing `/api/v1` REST endpoints and stateless Streamable HTTP `/mcp` server infrastructure.
-- [QUBZI](https://qubzi.com): Curated artisan commerce platform backed by multi-stage multimodal catalog compliance verification (3,764-item production and 500-item adversarial audit suites) and edge delivery (`<400 ms` TTFB).
-- Engineering Methodology: 64.22B+ tokens across 4,584 instrumented OpenAI Codex engineering threads and 988 automated verification gates, operating a 186-shard serverless SQLite edge data plane across 33 RPC gateway workers.
+## Foundational Academic Reference & Brewhub LLC Research Outcomes
+- Foundational Baseline Cited: Michal Edelstein, Danielle Ezuz, and Mirela Ben-Chen (Technion — Israel Institute of Technology), "AmiGo: Computational Design of Amigurumi Crochet Patterns," ACM Symposium on Computational Fabrication (SCF '22), 2022 (`arXiv:2211.01178`).
+- Key Algorithmic & Verification Advances Engineered in PattGen:
+  1. **Signed-Component Union-Parity Voxel SDF & Dual-Reference Loss Gate**: Position-welds UV seams and evaluates signed shell parity so unbooleaned intersecting multi-part meshes eliminate spurious interior tunnels (`teddy` spurious genus `21 -> 0`, `noseSphere` `10 -> 0`) while preserving hollow cavities, paired with 1-voxel morphological gap closing, figure-8 Marching Cubes crack repair, and 2,000-point original-to-remesh `p95Mm` / coverage gating.
+  2. **Guarded Planar-Unfolded Virtual-Edge Geodesic Solver & Multi-Seed Selection**: Interior-chord guarded (`0 < t < 1`) virtual-edge Dijkstra eliminates `sqrt(2)` edge-graph bias and computes geodesic + isoline + round plans in `22 ms`, paired with PCA + vertical extremum multi-seed ranking by ring isoperimetric circularity `4*pi*A/P^2`.
+  3. **Canonical-Phase Circular Constrained DTW & 3-Pass Join-as-You-Go**: Enforces bidirectional ratio bounds `[ceil(n/2), 2n]` over constrained DP steps `{(1,1)->X, (1,2)->V, (2,1)->A}`, bakes per-round rotational phase offsets into the 3D stitch embedding `X_G`, transposes limb branches to crochet tip-to-root from `R1: MagicRing, 6X`, and runs a 3-pass main-body solver emitting parent skip tokens (`K`) and equinumerous `Join:` seams.
+  4. **Biharmonic 3D Position-Based Dynamics (PBD) Relaxation & Falsifiable Rigid Scoring**: Relaxes `X_G -> Y_G` under row (`w`), `sc` column (`h`), and seam (`0.7h`) projections with biharmonic thin-plate smoothing (`mu = 0.12`) and zero target-anchoring bias, cutting 20 cm sphere verification latency from `18.6 s` (`d3-force-3d`) to `0.4 s` (`46x` speedup). Chiral `det = +1` Klein four-group PCA + scale-rigid ICP (`skipScaleFit: true`) + directional `d2,p95` tail penalty catches corrupted patterns (`all-increases-deleted` `99 -> 71`, `limbless teddy` `100 -> 48`).
+  5. **Zero-Server Browser Compilation & Neuro-Symbolic Gate Stack**: Compiles 17 repository GLB fixtures end-to-end in `246-635 ms` in client WebWorkers, snaps `3x3` footprint Lab color clusters strictly to 171 round-trip verified yarn tokens, pairs silhouette IoU with vertical width-profile `1 - RMS` and `512x512` multi-view colored WebGL yarn renders, and passes `2,029` automated unit/browser tests (`0` TypeScript errors; `64.22B+` instrumented OpenAI Codex tokens across `988` verification gates).
