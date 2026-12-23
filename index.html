@@ -1080,95 +1080,92 @@
             <span class="figure-badge">246–635 ms client WebWorker compile · 46× faster PBD verification</span>
           </div>
           <div class="figure-canvas">
-            <svg class="figure-svg" viewBox="0 0 1080 270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four-panel geometric schematic showing signed-component union-parity voxel remeshing, guarded virtual-edge geodesic slicing with skip-arc segmentation, canonical-phase constrained circular DTW, and biharmonic PBD embedding relaxation">
-              <!-- Panel dividers & grid -->
-              <g stroke="#14171c" stroke-opacity="0.08" stroke-width="1">
-                <line x1="270" y1="12" x2="270" y2="258"/>
-                <line x1="540" y1="12" x2="540" y2="258"/>
-                <line x1="810" y1="12" x2="810" y2="258"/>
-                <line x1="12" y1="42" x2="1068" y2="42"/>
-                <line x1="12" y1="226" x2="1068" y2="226"/>
+            <svg class="figure-svg" viewBox="0 0 1160 308" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four-panel geometric schematic showing signed-component union-parity voxel remeshing, guarded virtual-edge geodesic slicing with skip-arc segmentation, canonical-phase constrained circular DTW, and biharmonic PBD embedding relaxation">
+              <!-- Panel A Card (x: 16..286, center: 151) -->
+              <rect x="16" y="12" width="270" height="284" rx="8" fill="#faf9f5" stroke="#14171c" stroke-opacity="0.12"/>
+              <line x1="16" y1="66" x2="286" y2="66" stroke="#14171c" stroke-opacity="0.08"/>
+              <line x1="16" y1="246" x2="286" y2="246" stroke="#14171c" stroke-opacity="0.08"/>
+              <text x="30" y="34" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">(a) Union-parity voxel SDF</text>
+              <text x="30" y="51" fill="#5f6775" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Signed shell winding &amp; p95</text>
+              <g transform="translate(145, 156)">
+                <circle cx="-20" cy="6" r="50" fill="#f1efe8" stroke="#14171c" stroke-width="1.4"/>
+                <rect x="6" y="-46" width="42" height="64" rx="21" transform="rotate(28 27 -14)" fill="#f1efe8" stroke="#19417a" stroke-width="1.4"/>
+                <path d="M 6 -18 C 21 -11, 29 4, 21 20 C 8 16, 1 0, 6 -18 Z" fill="#a84b10" fill-opacity="0.18" stroke="#a84b10" stroke-width="1.3" stroke-dasharray="3 2"/>
+                <text x="34" y="4" fill="#a84b10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">overlap</text>
+                <text x="34" y="16" fill="#a84b10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">ω(x) &gt; 0</text>
+                <circle cx="-20" cy="6" r="55" stroke="#166534" stroke-width="1.1" stroke-dasharray="4 3"/>
               </g>
+              <text x="30" y="266" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">teddy: g = 21 → g = 0</text>
+              <text x="30" y="282" fill="#5f6775" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">2,000-pt orig↔remesh gate</text>
 
-              <!-- PANEL A: Signed-Component Union Parity Voxel SDF -->
-              <text x="22" y="28" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">(a) Union-parity voxel SDF &amp; loss gate</text>
-              <g transform="translate(135, 134)">
-                <!-- Torso sphere + intersecting limb cylinder -->
-                <circle cx="-18" cy="6" r="54" fill="#f1efe8" stroke="#14171c" stroke-width="1.4"/>
-                <rect x="8" y="-48" width="44" height="68" rx="22" transform="rotate(28 30 -14)" fill="#f1efe8" stroke="#19417a" stroke-width="1.4"/>
-                <!-- Highlighted overlap zone that naive even-parity inverted -->
-                <path d="M 8 -20 C 24 -12, 32 4, 24 22 C 10 18, 2 0, 8 -20 Z" fill="#a84b10" fill-opacity="0.18" stroke="#a84b10" stroke-width="1.3" stroke-dasharray="3 2"/>
-                <text x="36" y="4" fill="#a84b10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">overlap</text>
-                <text x="36" y="16" fill="#a84b10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">ω(x) &gt; 0</text>
-                <!-- Reconstructed clean outer contour -->
-                <circle cx="-18" cy="6" r="59" stroke="#166534" stroke-width="1.1" stroke-dasharray="4 3"/>
+              <!-- Panel B Card (x: 302..572, center: 437) -->
+              <rect x="302" y="12" width="270" height="284" rx="8" fill="#faf9f5" stroke="#14171c" stroke-opacity="0.12"/>
+              <line x1="302" y1="66" x2="572" y2="66" stroke="#14171c" stroke-opacity="0.08"/>
+              <line x1="302" y1="246" x2="572" y2="246" stroke="#14171c" stroke-opacity="0.08"/>
+              <text x="316" y="34" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">(b) Virtual-edge geodesic</text>
+              <text x="316" y="51" fill="#5f6775" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Planar chord guard · 22 ms</text>
+              <g transform="translate(432, 156)">
+                <polygon points="-96,-34 -34,-50 -54,12" fill="#ffffff" stroke="#14171c" stroke-width="1.2"/>
+                <polygon points="-34,-50 10,-6 -54,12" fill="#f1efe8" stroke="#14171c" stroke-width="1.2"/>
+                <line x1="-34" y1="-50" x2="-54" y2="12" stroke="#14171c" stroke-width="1.5"/>
+                <line x1="-96" y1="-34" x2="10" y2="-6" stroke="#19417a" stroke-width="1.6" stroke-dasharray="4 2"/>
+                <circle cx="-44" cy="-19" r="3.5" fill="#a84b10"/>
+                <text x="-96" y="32" fill="#19417a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">0 &lt; t &lt; 1 chord</text>
+                <ellipse cx="64" cy="36" rx="32" ry="9" stroke="#14171c" stroke-width="1.2"/>
+                <ellipse cx="64" cy="12" rx="36" ry="10" stroke="#19417a" stroke-width="1.3"/>
+                <ellipse cx="45" cy="-15" rx="15" ry="6.5" stroke="#166534" stroke-width="1.3"/>
+                <ellipse cx="84" cy="-15" rx="15" ry="6.5" stroke="#a84b10" stroke-width="1.3"/>
+                <ellipse cx="45" cy="-36" rx="11" ry="4.5" stroke="#166534" stroke-width="1.2"/>
+                <ellipse cx="84" cy="-36" rx="11" ry="4.5" stroke="#a84b10" stroke-width="1.2"/>
+                <circle cx="64" cy="49" r="3.2" fill="#166534"/>
               </g>
-              <text x="22" y="246" fill="#5f6775" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">teddy spurious g=21 → g=0 · orig↔remesh p95</text>
+              <text x="316" y="266" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Removes √2 lattice bias</text>
+              <text x="316" y="282" fill="#5f6775" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">PCA &amp; 4πA/P² seed ranking</text>
 
-              <!-- PANEL B: Virtual-Edge Geodesic & Ring-Distance Branch Tracking -->
-              <text x="288" y="28" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">(b) Guarded virtual-edge geodesic (22 ms)</text>
-              <g transform="translate(405, 132)">
-                <!-- Unfolded triangle pair (a,b,c,d') showing 0 < t < 1 chord -->
-                <polygon points="-92,-38 -24,-54 -46,12" fill="#ffffff" stroke="#14171c" stroke-width="1.2"/>
-                <polygon points="-24,-54 22,-8 -46,12" fill="#f1efe8" stroke="#14171c" stroke-width="1.2"/>
-                <line x1="-24" y1="-54" x2="-46" y2="12" stroke="#14171c" stroke-width="1.5"/>
-                <line x1="-92" y1="-38" x2="22" y2="-8" stroke="#19417a" stroke-width="1.6" stroke-dasharray="4 2"/>
-                <circle cx="-36" cy="-18" r="3.5" fill="#a84b10"/>
-                <text x="-94" y="32" fill="#19417a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">0 &lt; t &lt; 1 chord</text>
-                <!-- Right mini schematic: branching isoline rings -->
-                <ellipse cx="64" cy="40" rx="34" ry="10" stroke="#14171c" stroke-width="1.2"/>
-                <ellipse cx="64" cy="14" rx="38" ry="11" stroke="#19417a" stroke-width="1.3"/>
-                <ellipse cx="44" cy="-16" rx="16" ry="7" stroke="#166534" stroke-width="1.3"/>
-                <ellipse cx="86" cy="-16" rx="16" ry="7" stroke="#a84b10" stroke-width="1.3"/>
-                <ellipse cx="44" cy="-38" rx="12" ry="5" stroke="#166534" stroke-width="1.2"/>
-                <ellipse cx="86" cy="-38" rx="12" ry="5" stroke="#a84b10" stroke-width="1.2"/>
-                <circle cx="64" cy="54" r="3.5" fill="#166534"/>
+              <!-- Panel C Card (x: 588..858, center: 723) -->
+              <rect x="588" y="12" width="270" height="284" rx="8" fill="#faf9f5" stroke="#14171c" stroke-opacity="0.12"/>
+              <line x1="588" y1="66" x2="858" y2="66" stroke="#14171c" stroke-opacity="0.08"/>
+              <line x1="588" y1="246" x2="858" y2="246" stroke="#14171c" stroke-opacity="0.08"/>
+              <text x="602" y="34" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">(c) Canonical circular DTW</text>
+              <text x="602" y="51" fill="#5f6775" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Phase-baked X_G + skip K</text>
+              <g transform="translate(723, 156)">
+                <ellipse cx="0" cy="-32" rx="70" ry="17" fill="#ffffff" stroke="#19417a" stroke-width="1.4"/>
+                <ellipse cx="0" cy="32" rx="60" ry="15" fill="#ffffff" stroke="#14171c" stroke-width="1.3"/>
+                <line x1="-50" y1="26" x2="-58" y2="-24" stroke="#14171c" stroke-opacity="0.55" stroke-width="1.2"/>
+                <line x1="-24" y1="42" x2="-34" y2="-18" stroke="#19417a" stroke-width="1.6"/>
+                <line x1="-24" y1="42" x2="-13" y2="-16" stroke="#19417a" stroke-width="1.6"/>
+                <line x1="2" y1="47" x2="6" y2="-15" stroke="#14171c" stroke-opacity="0.55" stroke-width="1.2"/>
+                <line x1="22" y1="45" x2="30" y2="-17" stroke="#166534" stroke-width="1.5"/>
+                <line x1="39" y1="41" x2="30" y2="-17" stroke="#166534" stroke-width="1.5"/>
+                <path d="M 45 24 A 60 15 0 0 1 60 32" stroke="#a84b10" stroke-width="3"/>
+                <text x="38" y="9" fill="#a84b10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">skip K</text>
+                <circle cx="-24" cy="42" r="3.2" fill="#19417a"/>
+                <circle cx="-34" cy="-18" r="3.2" fill="#19417a"/>
+                <circle cx="-13" cy="-16" r="3.2" fill="#19417a"/>
               </g>
-              <text x="288" y="246" fill="#5f6775" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">eliminates √2 edge bias · PCA/circularity seed</text>
+              <text x="602" y="266" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Steps {(1,1),(1,2),(2,1)}</text>
+              <text x="602" y="282" fill="#5f6775" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Bakes offset θ_i into X_G</text>
 
-              <!-- PANEL C: Canonical-Phase Constrained Circular DTW -->
-              <text x="556" y="28" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">(c) Canonical-phase circular DTW + K skip</text>
-              <g transform="translate(675, 134)">
-                <!-- Upper ring C_i and lower ring C_{i-1} -->
-                <ellipse cx="0" cy="-34" rx="74" ry="18" fill="#ffffff" stroke="#19417a" stroke-width="1.4"/>
-                <ellipse cx="0" cy="34" rx="64" ry="16" fill="#ffffff" stroke="#14171c" stroke-width="1.3"/>
-                <!-- Couplings: (1,1) X, (1,2) V, (2,1) A, and skipped arc K -->
-                <line x1="-54" y1="28" x2="-62" y2="-26" stroke="#14171c" stroke-opacity="0.55" stroke-width="1.2"/>
-                <!-- V (1 -> 2 increase at nose protrusion) -->
-                <line x1="-26" y1="45" x2="-36" y2="-20" stroke="#19417a" stroke-width="1.6"/>
-                <line x1="-26" y1="45" x2="-14" y2="-17" stroke="#19417a" stroke-width="1.6"/>
-                <!-- X (1 -> 1) -->
-                <line x1="2" y1="50" x2="6" y2="-16" stroke="#14171c" stroke-opacity="0.55" stroke-width="1.2"/>
-                <!-- A (2 -> 1 decrease) -->
-                <line x1="24" y1="48" x2="32" y2="-18" stroke="#166534" stroke-width="1.5"/>
-                <line x1="42" y1="44" x2="32" y2="-18" stroke="#166534" stroke-width="1.5"/>
-                <!-- K skip arc on parent ring -->
-                <path d="M 48 26 A 64 16 0 0 1 64 34" stroke="#a84b10" stroke-width="3"/>
-                <text x="40" y="10" fill="#a84b10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600">skip K</text>
-                <!-- Baked phase anchor node -->
-                <circle cx="-26" cy="45" r="3.5" fill="#19417a"/>
-                <circle cx="-36" cy="-20" r="3.5" fill="#19417a"/>
-                <circle cx="-14" cy="-17" r="3.5" fill="#19417a"/>
-              </g>
-              <text x="556" y="246" fill="#5f6775" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">steps {(1,1),(1,2),(2,1)} · bakes offset into X_G</text>
-
-              <!-- PANEL D: Biharmonic 3D PBD Relaxation & Rigid d2,p95 Gate -->
-              <text x="826" y="28" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">(d) Biharmonic PBD &amp; rigid d2,p95 score</text>
-              <g transform="translate(945, 132)">
-                <!-- Reference mesh silhouette vs relaxed PBD stitch lattice -->
-                <path d="M 0 -64 L 16 -22 L 60 -18 L 24 10 L 38 54 L 0 28 L -38 54 L -24 10 L -60 -18 L -16 -22 Z" fill="#f1efe8" stroke="#14171c" stroke-opacity="0.35" stroke-width="1.3" stroke-dasharray="3 2"/>
-                <path d="M 0 -61 L 15 -21 L 57 -17 L 23 10 L 36 51 L 0 27 L -36 51 L -23 10 L -57 -17 L -15 -21 Z" fill="none" stroke="#166534" stroke-width="1.8"/>
-                <!-- Stitch nodes at star tips -->
+              <!-- Panel D Card (x: 874..1144, center: 1009) -->
+              <rect x="874" y="12" width="270" height="284" rx="8" fill="#faf9f5" stroke="#14171c" stroke-opacity="0.12"/>
+              <line x1="874" y1="66" x2="1144" y2="66" stroke="#14171c" stroke-opacity="0.08"/>
+              <line x1="874" y1="246" x2="1144" y2="246" stroke="#14171c" stroke-opacity="0.08"/>
+              <text x="888" y="34" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">(d) Biharmonic PBD solve</text>
+              <text x="888" y="51" fill="#5f6775" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Chiral det=+1 &amp; d2,p95 gate</text>
+              <g transform="translate(1009, 156)">
+                <path d="M 0 -58 L 15 -20 L 55 -16 L 22 9 L 35 49 L 0 25 L -35 49 L -22 9 L -55 -16 L -15 -20 Z" fill="#f1efe8" stroke="#14171c" stroke-opacity="0.35" stroke-width="1.3" stroke-dasharray="3 2"/>
+                <path d="M 0 -55 L 14 -19 L 52 -15 L 21 9 L 33 46 L 0 24 L -33 46 L -21 9 L -52 -15 L -14 -19 Z" fill="none" stroke="#166534" stroke-width="1.8"/>
                 <g fill="#ffffff" stroke="#166534" stroke-width="1.5">
-                  <circle cx="0" cy="-61" r="3"/>
-                  <circle cx="57" cy="-17" r="3"/>
-                  <circle cx="36" cy="51" r="3"/>
-                  <circle cx="-36" cy="51" r="3"/>
-                  <circle cx="-57" cy="-17" r="3"/>
+                  <circle cx="0" cy="-55" r="3"/>
+                  <circle cx="52" cy="-15" r="3"/>
+                  <circle cx="33" cy="46" r="3"/>
+                  <circle cx="-33" cy="46" r="3"/>
+                  <circle cx="-52" cy="-15" r="3"/>
                 </g>
-                <circle cx="0" cy="27" r="3.5" fill="#19417a"/>
+                <circle cx="0" cy="24" r="3.2" fill="#19417a"/>
               </g>
-              <text x="826" y="246" fill="#166534" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">18.6 s → 0.4 s · det=+1 rigid ICP (no scale mask)</text>
+              <text x="888" y="266" fill="#166534" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600">18.6 s → 0.4 s (46× faster)</text>
+              <text x="888" y="282" fill="#5f6775" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">No RMS scale-fit masking</text>
             </svg>
           </div>
           <figcaption class="figure-caption">
@@ -1414,72 +1411,61 @@
             <span class="figure-badge">Verified in joinAsYouGo.spec.ts &amp; scoreDiscrimination.spec.ts</span>
           </div>
           <div class="figure-canvas">
-            <svg class="figure-svg" viewBox="0 0 1080 232" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two-part technical figure: left showing three-pass join-as-you-go skip-arc K preventing double stitch consumption at limb seams; right showing falsification scores comparing RMS scale-fitted registration against rigid PBD + d2,p95 scoring">
-              <line x1="540" y1="12" x2="540" y2="220" stroke="#14171c" stroke-opacity="0.10" stroke-width="1"/>
+            <svg class="figure-svg" viewBox="0 0 1160 236" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two-part technical figure: left showing three-pass join-as-you-go skip-arc K preventing double stitch consumption at limb seams; right showing falsification scores comparing RMS scale-fitted registration against rigid PBD + d2,p95 scoring">
+              <line x1="576" y1="12" x2="576" y2="224" stroke="#14171c" stroke-opacity="0.10" stroke-width="1"/>
 
               <!-- Left diagram: Join-as-you-go Skip Arc K -->
               <text x="20" y="26" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">(a) Parent skip-arc conservation &amp; tip-to-root child transpose</text>
               <!-- Without K (defective double consumption) -->
-              <g transform="translate(132, 126)">
-                <rect x="-108" y="-76" width="216" height="146" rx="8" fill="#f1efe8" stroke="#14171c" stroke-opacity="0.14"/>
-                <text x="-94" y="-56" fill="#a84b10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">Without skip K (double-consumed)</text>
-                <ellipse cx="-16" cy="24" rx="62" ry="16" fill="#ffffff" stroke="#14171c" stroke-width="1.2"/>
-                <ellipse cx="-16" cy="-16" rx="58" ry="15" fill="none" stroke="#a84b10" stroke-width="1.3" stroke-dasharray="3 2"/>
-                <!-- Limb cylinder jammed onto closed ring -->
-                <path d="M 22 18 L 68 -24 L 88 -10 L 42 30" fill="#a84b10" fill-opacity="0.14" stroke="#a84b10" stroke-width="1.3"/>
-                <!-- Pinch arrows -->
-                <path d="M 38 -12 L 26 14" stroke="#a84b10" stroke-width="1.5"/>
-                <text x="-94" y="58" fill="#5f6775" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">R_{r+1} &amp; limb both pull S_a..S_b</text>
+              <g transform="translate(148, 128)">
+                <rect x="-128" y="-76" width="256" height="148" rx="8" fill="#f1efe8" stroke="#14171c" stroke-opacity="0.14"/>
+                <text x="-112" y="-55" fill="#a84b10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">Without skip K (double use)</text>
+                <ellipse cx="-18" cy="24" rx="62" ry="16" fill="#ffffff" stroke="#14171c" stroke-width="1.2"/>
+                <ellipse cx="-18" cy="-16" rx="58" ry="15" fill="none" stroke="#a84b10" stroke-width="1.3" stroke-dasharray="3 2"/>
+                <path d="M 20 18 L 66 -24 L 86 -10 L 40 30" fill="#a84b10" fill-opacity="0.14" stroke="#a84b10" stroke-width="1.3"/>
+                <path d="M 36 -12 L 24 14" stroke="#a84b10" stroke-width="1.5"/>
+                <text x="-112" y="58" fill="#5f6775" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">R_{r+1} &amp; limb both pull S_a..S_b</text>
               </g>
 
               <!-- With 3-pass K + Join (PattGen) -->
-              <g transform="translate(392, 126)">
-                <rect x="-124" y="-76" width="248" height="146" rx="8" fill="#ffffff" stroke="#166534" stroke-opacity="0.35"/>
-                <text x="-110" y="-56" fill="#166534" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">PattGen 3-pass K + tip-to-root Join</text>
-                <!-- Parent R_r with reserved open seam arc -->
-                <ellipse cx="-26" cy="26" rx="60" ry="15" fill="#f6f5f0" stroke="#14171c" stroke-width="1.2"/>
-                <path d="M 18 16 A 60 15 0 0 1 34 26" stroke="#a84b10" stroke-width="3.2"/>
-                <!-- Parent R_{r+1} arching cleanly over non-skipped arc -->
-                <path d="M 16 -14 A 52 13 0 1 0 28 -4" stroke="#19417a" stroke-width="1.5" fill="none"/>
-                <!-- Child limb crocheting from tip MR(6) -> boundary R_last -->
-                <path d="M 18 16 L 74 -30 C 84 -36, 98 -24, 90 -14 L 34 26" fill="#166534" fill-opacity="0.10" stroke="#166534" stroke-width="1.4"/>
-                <circle cx="85" cy="-24" r="3.5" fill="#166534"/>
-                <text x="52" y="-40" fill="#166534" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">P2 R1: MR,6X</text>
-                <text x="-110" y="58" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">R_{r+1} emits L×K · Join S_a..S_b = P2R_m</text>
+              <g transform="translate(426, 128)">
+                <rect x="-132" y="-76" width="264" height="148" rx="8" fill="#ffffff" stroke="#166534" stroke-opacity="0.35"/>
+                <text x="-116" y="-55" fill="#166534" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">PattGen 3-pass K + tip Join</text>
+                <ellipse cx="-28" cy="26" rx="60" ry="15" fill="#f6f5f0" stroke="#14171c" stroke-width="1.2"/>
+                <path d="M 16 16 A 60 15 0 0 1 32 26" stroke="#a84b10" stroke-width="3.2"/>
+                <path d="M 14 -14 A 52 13 0 1 0 26 -4" stroke="#19417a" stroke-width="1.5" fill="none"/>
+                <path d="M 16 16 L 72 -30 C 82 -36, 96 -24, 88 -14 L 32 26" fill="#166534" fill-opacity="0.10" stroke="#166534" stroke-width="1.4"/>
+                <circle cx="83" cy="-24" r="3.5" fill="#166534"/>
+                <text x="48" y="-40" fill="#166534" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">P2 R1: MR,6X</text>
+                <text x="-116" y="58" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">R_{r+1} skips L×K · Join = P2R_m</text>
               </g>
 
               <!-- Right diagram: Metric Falsifiability Bar Chart -->
-              <text x="562" y="26" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">(b) Verification falsifiability (corrupted pattern rejection)</text>
-              <g transform="translate(562, 48)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">
-                <!-- Row 1 -->
+              <text x="598" y="26" fill="#14171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">(b) Verification falsifiability (corrupted pattern rejection)</text>
+              <g transform="translate(598, 50)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">
                 <text x="0" y="18" fill="#14171c">Valid sphere stitch program</text>
-                <rect x="216" y="6" width="240" height="15" rx="3" fill="#166534"/>
-                <text x="464" y="18" fill="#166534" font-weight="600">100</text>
+                <rect x="224" y="6" width="240" height="15" rx="3" fill="#166534"/>
+                <text x="472" y="18" fill="#166534" font-weight="600">100</text>
 
-                <!-- Row 2 -->
                 <text x="0" y="52" fill="#3e4551">All increases deleted (scale-fit)</text>
-                <rect x="216" y="40" width="237.6" height="15" rx="3" fill="#a84b10" fill-opacity="0.35"/>
-                <text x="464" y="52" fill="#a84b10">99 (masked)</text>
+                <rect x="224" y="40" width="237.6" height="15" rx="3" fill="#a84b10" fill-opacity="0.35"/>
+                <text x="472" y="52" fill="#a84b10">99 (masked)</text>
 
-                <!-- Row 3 -->
                 <text x="0" y="80" fill="#14171c">All increases deleted (rigid PBD)</text>
-                <rect x="216" y="68" width="170.4" height="15" rx="3" fill="#19417a"/>
-                <text x="394" y="80" fill="#19417a" font-weight="600">71</text>
+                <rect x="224" y="68" width="170.4" height="15" rx="3" fill="#19417a"/>
+                <text x="402" y="80" fill="#19417a" font-weight="600">71</text>
 
-                <!-- Row 4 -->
                 <text x="0" y="114" fill="#14171c">Teddy all limbs amputated (d2,p95)</text>
-                <rect x="216" y="102" width="115.2" height="15" rx="3" fill="#19417a"/>
-                <text x="340" y="114" fill="#19417a" font-weight="600">48 (&lt;60 retry)</text>
+                <rect x="224" y="102" width="115.2" height="15" rx="3" fill="#19417a"/>
+                <text x="348" y="114" fill="#19417a" font-weight="600">48 (&lt;60 retry)</text>
 
-                <!-- Row 5 -->
                 <text x="0" y="146" fill="#14171c">1.4× target scale mismatch (rigid)</text>
-                <rect x="216" y="134" width="74.4" height="15" rx="3" fill="#a84b10"/>
-                <text x="298" y="146" fill="#a84b10" font-weight="600">31</text>
+                <rect x="224" y="134" width="74.4" height="15" rx="3" fill="#a84b10"/>
+                <text x="306" y="146" fill="#a84b10" font-weight="600">31</text>
 
-                <!-- Row 6 -->
                 <text x="0" y="174" fill="#14171c">Capsule program vs. sphere mesh</text>
-                <rect x="216" y="162" width="16.8" height="15" rx="3" fill="#a84b10"/>
-                <text x="242" y="174" fill="#a84b10" font-weight="600">7</text>
+                <rect x="224" y="162" width="16.8" height="15" rx="3" fill="#a84b10"/>
+                <text x="250" y="174" fill="#a84b10" font-weight="600">7</text>
               </g>
             </svg>
           </div>
