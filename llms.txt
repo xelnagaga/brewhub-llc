@@ -1,0 +1,25 @@
+# Brewhub LLC (brewhub LLC)
+
+> Brewhub LLC is an independent Wyoming software and computational fabrication R&D company developing closed-manifold deformable-surface CAD software, demand intelligence MCP infrastructure, and verified commerce systems. Brewhub LLC is not affiliated with any beverage, brewing, or venture-fund entity.
+
+## Corporate Profile
+- Legal Name: brewhub LLC (also styled Brewhub LLC / BREWHUB LLC)
+- Structure: Single-Member Domestic Limited Liability Company
+- Jurisdiction: State of Wyoming, United States
+- Formation Date: 2024-06-28 (Active and in good standing; 2026 Annual Report filed)
+- Principal Office: 30 N Gould St Ste N, Sheridan, WY 82801, United States
+- Founder & CEO: Xianda Liu
+- Primary Contact: zed@zan.vc
+- Engineering Contact: x@zan.vc
+- Corporate Domain: https://zan.vc
+
+## Flagship Production Platform
+- [PattGen](https://pattgen.com): Computational soft-goods and discrete non-Euclidean deformable-surface CAD studio compiling 3D meshes, photographs, and geometric specifications into manufacturable closed-manifold crochet and textile stitch programs verified by sub-second Position-Based Dynamics yarn simulation (foundational to custom knitwear, deformable soft-robotics skins, and woven composite preforms).
+- [PattGen 3D Studio](https://pattgen.com/create): Interactive 3D mesh-to-stitch workspace and PBD yarn simulator.
+- [PattGen Entity & Legal Disclosure](https://pattgen.com/about): Public corporate disclosure for brewhub LLC.
+- [PattGen Documentation](https://docs.pattgen.com): Stitch symbol and DSL specification reference.
+
+## Additional First-Party Systems & Engineering Scale
+- [Trenzhub](https://trenzhub.com): Search demand intelligence SaaS exposing `/api/v1` REST endpoints and stateless Streamable HTTP `/mcp` server infrastructure.
+- [QUBZI](https://qubzi.com): Curated artisan commerce platform backed by multi-stage multimodal catalog compliance verification (3,764-item production and 500-item adversarial audit suites) and edge delivery (`<400 ms` TTFB).
+- Engineering Methodology: 64.22B+ tokens across 4,584 instrumented OpenAI Codex engineering threads and 988 automated verification gates, operating a 186-shard serverless SQLite edge data plane across 33 RPC gateway workers.

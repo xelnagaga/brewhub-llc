@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zan.vc/sitemap.xml

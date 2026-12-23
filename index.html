@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brewhub LLC — Computational Fabrication &amp; Software R&amp;D</title>
+  <meta name="description" content="Brewhub LLC (brewhub LLC) is an independent Wyoming software and computational fabrication R&amp;D company building PattGen (pattgen.com), Trenzhub (trenzhub.com), and QUBZI (qubzi.com).">
+  <meta name="author" content="Brewhub LLC">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://zan.vc/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Brewhub LLC">
+  <meta property="og:title" content="Brewhub LLC — Computational Fabrication &amp; Software R&amp;D">
+  <meta property="og:description" content="Independent Wyoming software and computational fabrication R&amp;D company developing PattGen (pattgen.com) for closed-manifold deformable-surface CAD and stitch compilation.">
+  <meta property="og:url" content="https://zan.vc/">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Brewhub LLC — Computational Fabrication &amp; Software R&amp;D">
+  <meta name="twitter:description" content="Independent Wyoming software and computational fabrication R&amp;D company developing PattGen (pattgen.com), Trenzhub, and QUBZI.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://zan.vc/#organization",
+        "name": "Brewhub LLC",
+        "legalName": "brewhub LLC",
+        "url": "https://zan.vc",
+        "sameAs": [
+          "https://pattgen.com",
+          "https://pattgen.com/about",
+          "https://trenzhub.com",
+          "https://qubzi.com"
+        ],
+        "founder": {
+          "@type": "Person",
+          "name": "Xianda Liu",
+          "jobTitle": "Founder & CEO"
+        },
+        "email": "zed@zan.vc",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "corporate and research partnerships",
+            "email": "zed@zan.vc",
+            "availableLanguage": ["English"]
+          },
+          {
+            "@type": "ContactPoint",
+            "contactType": "engineering and operations",
+            "email": "x@zan.vc",
+            "availableLanguage": ["English"]
+          }
+        ],
+        "foundingDate": "2024-06-28",
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Wyoming, United States"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "30 N Gould St Ste N",
+          "addressLocality": "Sheridan",
+          "addressRegion": "WY",
+          "postalCode": "82801",
+          "addressCountry": "US"
+        },
+        "owns": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "PattGen",
+            "applicationCategory": "DesignApplication",
+            "operatingSystem": "Web",
+            "url": "https://pattgen.com",
+            "description": "Computational soft-goods and discrete non-Euclidean deformable-surface CAD studio compiling 3D meshes, photographs, and specifications into manufacturable closed-manifold stitch programs verified by Position-Based Dynamics yarn simulation."
+          },
+          {
+            "@type": "WebApplication",
+            "name": "Trenzhub",
+            "applicationCategory": "BusinessApplication",
+            "url": "https://trenzhub.com",
+            "description": "Demand intelligence platform and stateless Streamable HTTP MCP server infrastructure."
+          },
+          {
+            "@type": "WebSite",
+            "name": "QUBZI",
+            "url": "https://qubzi.com",
+            "description": "Curated artisan commerce platform backed by multimodal catalog verification and serverless edge delivery."
+          }
+        ],
+        "description": "Brewhub LLC is an independent Wyoming software and computational fabrication R&D company and is not affiliated with any beverage, brewing, or venture-fund entity."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://zan.vc/#website",
+        "url": "https://zan.vc",
+        "name": "Brewhub LLC",
+        "publisher": {
+          "@id": "https://zan.vc/#organization"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-page: #f6f5f1;
+      --bg-card: #ffffff;
+      --bg-raised: #eeece5;
+      --bg-canvas: #f2f0e9;
+      --ink-primary: #14171c;
+      --ink-secondary: #454c57;
+      --ink-muted: #636b78;
+      --accent: #1a4480;
+      --accent-hover: #133463;
+      --accent-subtle: rgba(26, 68, 128, 0.08);
+      --oxide: #a84b10;
+      --verified: #166534;
+      --verified-bg: rgba(22, 101, 52, 0.08);
+      --line: rgba(20, 23, 28, 0.10);
+      --line-strong: rgba(20, 23, 28, 0.18);
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.55;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* Top navigation */
+    .site-header {
+      border-bottom: 1px solid var(--line);
+      background-color: var(--bg-page);
+    }
+
+    .header-inner {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 24px;
+      height: 24px;
+      color: var(--ink-primary);
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      line-height: 1;
+    }
+
+    .brand-jurisdiction {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+      padding-left: 12px;
+      border-left: 1px solid var(--line-strong);
+      line-height: 1;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-link {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      transition: color 150ms var(--ease);
+    }
+
+    .nav-link:hover {
+      color: var(--ink-primary);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1;
+      border-radius: 8px;
+      transition: background-color 150ms var(--ease), border-color 150ms var(--ease), color 150ms var(--ease), transform 120ms var(--ease);
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-sm {
+      height: 36px;
+      padding: 0 16px;
+    }
+
+    .btn-lg {
+      height: 44px;
+      padding: 0 20px;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+      border: 1px solid var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-card);
+      color: var(--ink-primary);
+      border: 1px solid var(--line-strong);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-raised);
+    }
+
+    .icon-arrow {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    /* Hero section */
+    .hero {
+      padding: 64px 0 72px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 11fr) minmax(0, 13fr);
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 16px;
+      color: var(--ink-muted);
+      margin: 0 0 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 3px;
+      background-color: var(--verified);
+      display: inline-block;
+    }
+
+    .hero-title {
+      font-size: 44px;
+      line-height: 1.08;
+      font-weight: 500;
+      letter-spacing: -0.025em;
+      margin: 0 0 20px;
+      color: var(--ink-primary);
+    }
+
+    .hero-lead {
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+      margin: 0 0 28px;
+      max-width: 34rem;
+    }
+
+    .hero-lead strong {
+      color: var(--ink-primary);
+      font-weight: 500;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .hero-meta a {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .hero-meta a:hover {
+      text-decoration: underline;
+    }
+
+    /* Technical CAD Workbench Diagram (Hero Moment) */
+    .workbench {
+      background-color: var(--bg-card);
+      border: 1px solid var(--line-strong);
+      border-radius: 16px;
+      padding: 8px;
+      box-shadow: 0 1px 2px rgba(20, 23, 28, 0.04), 0 8px 24px rgba(20, 23, 28, 0.05);
+    }
+
+    .workbench-inner {
+      background-color: var(--bg-canvas);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .workbench-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      background-color: var(--bg-card);
+      border-bottom: 1px solid var(--line);
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+
+    .workbench-title {
+      color: var(--ink-primary);
+      font-weight: 500;
+    }
+
+    .workbench-status {
+      color: var(--verified);
+      background-color: var(--verified-bg);
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cad-canvas {
+      padding: 16px;
+    }
+
+    .cad-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .workbench-program {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      padding: 12px 16px 16px;
+      border-top: 1px solid var(--line);
+      background-color: var(--bg-card);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .program-block-label {
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+      font-size: 11px;
+    }
+
+    .program-code {
+      color: var(--ink-primary);
+      line-height: 1.5;
+    }
+
+    .program-code span {
+      color: var(--ink-muted);
+    }
+
+    /* Sections */
+    .section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-header {
+      display: grid;
+      grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+      gap: 32px;
+      margin-bottom: 40px;
+      align-items: baseline;
+    }
+
+    .section-index {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .section-heading {
+      font-size: 28px;
+      line-height: 1.18;
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      margin: 0 0 12px;
+      color: var(--ink-primary);
+    }
+
+    .section-desc {
+      font-size: 15px;
+      color: var(--ink-secondary);
+      margin: 0;
+      max-width: 42rem;
+    }
+
+    /* Flagship PattGen Feature Panel */
+    .flagship-panel {
+      background-color: var(--bg-card);
+      border: 1px solid var(--line-strong);
+      border-radius: 16px;
+      padding: 32px;
+    }
+
+    .flagship-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--line);
+      flex-wrap: wrap;
+    }
+
+    .flagship-name-row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .flagship-name {
+      font-size: 24px;
+      font-weight: 500;
+      margin: 0;
+      color: var(--ink-primary);
+    }
+
+    .flagship-domain {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--accent);
+    }
+
+    .flagship-summary {
+      margin: 0;
+      color: var(--ink-secondary);
+      max-width: 40rem;
+    }
+
+    .flagship-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .spec-columns {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      padding-top: 24px;
+    }
+
+    .spec-item-title {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-primary);
+      margin: 0 0 8px;
+    }
+
+    .spec-item-body {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    .spec-mono-note {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Secondary Systems & Methodology Rhythm */
+    .systems-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    .card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 500;
+      margin: 0;
+      color: var(--ink-primary);
+    }
+
+    .card-url {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .card-url:hover {
+      text-decoration: underline;
+    }
+
+    .card-body {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin: 0 0 20px;
+      line-height: 1.55;
+    }
+
+    .card-footer {
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Engineering Methodology & Telemetry Panel */
+    .methodology-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+      padding-bottom: 24px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .metric-label {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-bottom: 8px;
+    }
+
+    .metric-figure {
+      font-size: 28px;
+      font-weight: 500;
+      line-height: 1;
+      color: var(--ink-primary);
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 8px;
+    }
+
+    .metric-sub {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .methodology-prose {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin: 0;
+      max-width: 56rem;
+    }
+
+    /* Corporate Registry Table */
+    .registry-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 24px;
+    }
+
+    .ledger {
+      background-color: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .ledger-row {
+      display: grid;
+      grid-template-columns: 200px minmax(0, 1fr);
+      gap: 16px;
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--line);
+      align-items: baseline;
+    }
+
+    .ledger-row:last-child {
+      border-bottom: none;
+    }
+
+    .ledger-key {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .ledger-val {
+      font-size: 14px;
+      color: var(--ink-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ledger-val code {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      background-color: var(--bg-canvas);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .ledger-val a {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .ledger-val a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-panel {
+      background-color: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .contact-title {
+      font-size: 16px;
+      font-weight: 500;
+      margin: 0 0 8px;
+      color: var(--ink-primary);
+    }
+
+    .contact-text {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin: 0;
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 16px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .contact-role {
+      color: var(--ink-muted);
+    }
+
+    .contact-mail {
+      font-family: var(--font-mono);
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .contact-mail:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer & Disambiguation */
+    .site-footer {
+      padding: 40px 0 56px;
+    }
+
+    .disambiguation {
+      background-color: var(--bg-raised);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+
+    .disambiguation strong {
+      color: var(--ink-primary);
+      font-weight: 500;
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a:hover {
+      color: var(--ink-primary);
+      text-decoration: underline;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .section-header,
+      .spec-columns,
+      .systems-grid,
+      .registry-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-header {
+        gap: 8px;
+      }
+
+      .metrics-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero-title {
+        font-size: 36px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 20px;
+      }
+
+      .brand-jurisdiction,
+      .site-nav .nav-link {
+        display: none;
+      }
+
+      .hero {
+        padding: 40px 0 48px;
+      }
+
+      .hero-title {
+        font-size: 32px;
+      }
+
+      .workbench-program,
+      .metrics-strip,
+      .ledger-row {
+        grid-template-columns: 1fr;
+      }
+
+      .ledger-row {
+        gap: 4px;
+      }
+
+      .flagship-panel {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="Brewhub LLC home">
+        <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <polygon points="12 2.5 20.5 7.5 20.5 16.5 12 21.5 3.5 16.5 3.5 7.5"/>
+          <polyline points="3.5 7.5 12 12.5 20.5 7.5"/>
+          <line x1="12" y1="12.5" x2="12" y2="21.5"/>
+          <ellipse cx="12" cy="12" rx="5.5" ry="2.6" stroke-dasharray="2 2"/>
+        </svg>
+        <span class="brand-name">Brewhub LLC</span>
+        <span class="brand-jurisdiction">Sheridan, Wyoming · US</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#pattgen">PattGen</a>
+        <a class="nav-link" href="#systems">Systems</a>
+        <a class="nav-link" href="#methodology">Methodology</a>
+        <a class="nav-link" href="#corporate">Corporate record</a>
+        <a class="btn btn-sm btn-primary" href="https://pattgen.com" rel="noopener">
+          <span>Open PattGen</span>
+          <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Brewhub LLC (brewhub LLC) · Computational fabrication &amp; software R&amp;D</span>
+          </p>
+          <h1 class="hero-title">Compiling 3D geometry into manufacturable soft-goods topology</h1>
+          <p class="hero-lead">
+            <strong>Brewhub LLC</strong> is an independent US software and computational fabrication R&amp;D company incorporated in Wyoming. Our flagship engineering studio, <strong>PattGen</strong>, compiles 3D surface meshes, photographs, and specifications into closed-manifold crochet and textile stitch programs verified by Position-Based Dynamics yarn simulation.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-lg btn-primary" href="https://pattgen.com" rel="noopener">
+              <span>Launch PattGen Studio</span>
+              <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn-lg btn-secondary" href="https://pattgen.com/create" rel="noopener">
+              <span>Open 3D CAD Workspace</span>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span>Entity disclosure: <a href="https://pattgen.com/about" rel="noopener">pattgen.com/about</a></span>
+            <span>Founder &amp; CEO: Xianda Liu</span>
+            <span>Contact: <a href="mailto:zed@zan.vc">zed@zan.vc</a></span>
+          </div>
+        </div>
+
+        <div class="workbench" aria-label="PattGen closed-manifold compilation pipeline schematic">
+          <div class="workbench-inner">
+            <div class="workbench-bar">
+              <span class="workbench-title">pattgen.com · Manifold-to-stitch compiler</span>
+              <span class="workbench-status">χ = 2 (g = 0) · PBD converged</span>
+            </div>
+            <div class="cad-canvas">
+              <svg class="cad-svg" viewBox="0 0 560 236" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three-stage diagram showing closed 3D surface mesh, geodesic course-and-wale stitch graph, and Position-Based Dynamics relaxed yarn topology">
+                <!-- Subtle drafting grid -->
+                <g stroke="#14171c" stroke-opacity="0.06" stroke-width="1">
+                  <line x1="0" y1="40" x2="560" y2="40"/>
+                  <line x1="0" y1="118" x2="560" y2="118"/>
+                  <line x1="0" y1="196" x2="560" y2="196"/>
+                  <line x1="186" y1="8" x2="186" y2="228"/>
+                  <line x1="374" y1="8" x2="374" y2="228"/>
+                </g>
+
+                <!-- Stage 1: Closed 3D Manifold Surface -->
+                <g transform="translate(93, 114)">
+                  <ellipse cx="0" cy="0" rx="56" ry="68" fill="#ffffff" stroke="#14171c" stroke-width="1.4"/>
+                  <ellipse cx="0" cy="-36" rx="39" ry="11" stroke="#1a4480" stroke-width="1.1" stroke-dasharray="3 2"/>
+                  <ellipse cx="0" cy="-12" rx="52" ry="14" stroke="#1a4480" stroke-width="1.2"/>
+                  <ellipse cx="0" cy="14" rx="52" ry="14" stroke="#1a4480" stroke-width="1.2"/>
+                  <ellipse cx="0" cy="38" rx="38" ry="11" stroke="#1a4480" stroke-width="1.1" stroke-dasharray="3 2"/>
+                  <path d="M0 -68 C -24 -32, -24 32, 0 68" stroke="#14171c" stroke-opacity="0.35" stroke-width="1"/>
+                  <path d="M0 -68 C 24 -32, 24 32, 0 68" stroke="#14171c" stroke-opacity="0.35" stroke-width="1"/>
+                  <circle cx="0" cy="-68" r="3" fill="#1a4480"/>
+                  <circle cx="0" cy="68" r="3" fill="#1a4480"/>
+                </g>
+                <text x="20" y="22" fill="#636b78" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">01 · Input manifold</text>
+                <text x="20" y="220" fill="#454c57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">V=1,284  F=2,564</text>
+
+                <!-- Connector 1 -> 2 -->
+                <path d="M164 114H204" stroke="#14171c" stroke-opacity="0.4" stroke-width="1.2"/>
+                <path d="M200 110L205 114L200 118" stroke="#14171c" stroke-opacity="0.5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                <!-- Stage 2: Discrete Course & Wale Graph -->
+                <g transform="translate(280, 114)">
+                  <!-- Course rings -->
+                  <ellipse cx="0" cy="-42" rx="28" ry="9" stroke="#14171c" stroke-opacity="0.3" stroke-width="1"/>
+                  <ellipse cx="0" cy="-15" rx="46" ry="13" stroke="#1a4480" stroke-width="1.25"/>
+                  <ellipse cx="0" cy="15" rx="48" ry="13" stroke="#1a4480" stroke-width="1.25"/>
+                  <ellipse cx="0" cy="42" rx="32" ry="9" stroke="#14171c" stroke-opacity="0.3" stroke-width="1"/>
+                  <!-- Wale edges & bifurcation (inc) -->
+                  <line x1="-22" y1="-40" x2="-38" y2="-13" stroke="#a84b10" stroke-width="1.2"/>
+                  <line x1="-22" y1="-40" x2="-18" y2="-3" stroke="#a84b10" stroke-width="1.2"/>
+                  <line x1="0" y1="-33" x2="0" y2="-2" stroke="#14171c" stroke-opacity="0.45" stroke-width="1.1"/>
+                  <line x1="22" y1="-40" x2="18" y2="-3" stroke="#a84b10" stroke-width="1.2"/>
+                  <line x1="22" y1="-40" x2="38" y2="-13" stroke="#a84b10" stroke-width="1.2"/>
+                  <line x1="-38" y1="-13" x2="-40" y2="17" stroke="#14171c" stroke-opacity="0.45" stroke-width="1.1"/>
+                  <line x1="-18" y1="-3" x2="-18" y2="27" stroke="#14171c" stroke-opacity="0.45" stroke-width="1.1"/>
+                  <line x1="0" y1="-2" x2="0" y2="28" stroke="#14171c" stroke-opacity="0.45" stroke-width="1.1"/>
+                  <line x1="18" y1="-3" x2="18" y2="27" stroke="#14171c" stroke-opacity="0.45" stroke-width="1.1"/>
+                  <line x1="38" y1="-13" x2="40" y2="17" stroke="#14171c" stroke-opacity="0.45" stroke-width="1.1"/>
+                  <line x1="-40" y1="17" x2="-24" y2="43" stroke="#a84b10" stroke-width="1.2"/>
+                  <line x1="-18" y1="27" x2="-24" y2="43" stroke="#a84b10" stroke-width="1.2"/>
+                  <line x1="0" y1="28" x2="0" y2="51" stroke="#14171c" stroke-opacity="0.45" stroke-width="1.1"/>
+                  <line x1="18" y1="27" x2="24" y2="43" stroke="#a84b10" stroke-width="1.2"/>
+                  <line x1="40" y1="17" x2="24" y2="43" stroke="#a84b10" stroke-width="1.2"/>
+                  <!-- Stitch nodes -->
+                  <g fill="#ffffff" stroke="#1a4480" stroke-width="1.4">
+                    <circle cx="-22" cy="-40" r="3"/>
+                    <circle cx="0" cy="-33" r="3"/>
+                    <circle cx="22" cy="-40" r="3"/>
+                    <circle cx="-38" cy="-13" r="3.2" stroke="#a84b10"/>
+                    <circle cx="-18" cy="-3" r="3.2" stroke="#a84b10"/>
+                    <circle cx="0" cy="-2" r="3"/>
+                    <circle cx="18" cy="-3" r="3.2" stroke="#a84b10"/>
+                    <circle cx="38" cy="-13" r="3.2" stroke="#a84b10"/>
+                    <circle cx="-40" cy="17" r="3"/>
+                    <circle cx="-18" cy="27" r="3"/>
+                    <circle cx="0" cy="28" r="3"/>
+                    <circle cx="18" cy="27" r="3"/>
+                    <circle cx="40" cy="17" r="3"/>
+                    <circle cx="-24" cy="43" r="3" stroke="#a84b10"/>
+                    <circle cx="0" cy="51" r="3"/>
+                    <circle cx="24" cy="43" r="3" stroke="#a84b10"/>
+                  </g>
+                </g>
+                <text x="198" y="22" fill="#636b78" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">02 · Stitch graph</text>
+                <text x="198" y="220" fill="#454c57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">⌈n/2⌉ ≤ n′ ≤ 2n</text>
+
+                <!-- Connector 2 -> 3 -->
+                <path d="M354 114H394" stroke="#14171c" stroke-opacity="0.4" stroke-width="1.2"/>
+                <path d="M390 110L395 114L390 118" stroke="#14171c" stroke-opacity="0.5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                <!-- Stage 3: PBD Relaxed Yarn Loop Equilibrium -->
+                <g transform="translate(468, 114)">
+                  <rect x="-56" y="-58" width="112" height="116" rx="8" fill="#ffffff" stroke="#14171c" stroke-opacity="0.16"/>
+                  <!-- Interlocking crochet/knit yarn loop curves -->
+                  <path d="M-40 -30 C -32 -46, -16 -46, -8 -30 C 0 -14, 0 -46, 8 -30 C 16 -14, 32 -46, 40 -30" stroke="#a84b10" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M-40 -2 C -32 -18, -16 -18, -8 -2 C 0 14, 0 -18, 8 -2 C 16 14, 32 -18, 40 -2" stroke="#1a4480" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M-40 26 C -32 10, -16 10, -8 26 C 0 42, 0 10, 8 26 C 16 42, 32 10, 40 26" stroke="#166534" stroke-width="2" stroke-linecap="round"/>
+                  <!-- Vertical tension constraints -->
+                  <g stroke="#14171c" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="2 2">
+                    <line x1="-24" y1="-41" x2="-24" y2="36"/>
+                    <line x1="0" y1="-41" x2="0" y2="36"/>
+                    <line x1="24" y1="-41" x2="24" y2="36"/>
+                  </g>
+                </g>
+                <text x="386" y="22" fill="#636b78" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">03 · PBD yarn solve</text>
+                <text x="386" y="220" fill="#166534" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Δε = 0.012 · &lt;180 ms</text>
+              </svg>
+            </div>
+            <div class="workbench-program">
+              <div>
+                <div class="program-block-label">Compiled closed-manifold instruction stream</div>
+                <div class="program-code">
+                  R01: MR, 6 sc <span>(6)</span><br>
+                  R02: 6 inc <span>(12)</span><br>
+                  R03: [sc, inc] × 6 <span>(18)</span>
+                </div>
+              </div>
+              <div>
+                <div class="program-block-label">Topological &amp; physical verification gates</div>
+                <div class="program-code">
+                  Manifold boundary loops: <span>0</span><br>
+                  Course ratio bounds: <span>pass</span><br>
+                  3D PBD rest-length drift: <span>&lt;1.5%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pattgen" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-index">01 / Flagship platform</div>
+          <div>
+            <h2 class="section-heading">PattGen — Computational soft-goods &amp; deformable-surface CAD</h2>
+            <p class="section-desc">
+              Owned and operated by Brewhub LLC, PattGen bridges continuous 3D surface geometry and discrete stitch-by-stitch textile fabrication.
+            </p>
+          </div>
+        </div>
+
+        <div class="flagship-panel">
+          <div class="flagship-top">
+            <div>
+              <div class="flagship-name-row">
+                <h3 class="flagship-name">PattGen</h3>
+                <a class="flagship-domain" href="https://pattgen.com" rel="noopener">https://pattgen.com</a>
+              </div>
+              <p class="flagship-summary">
+                Discrete non-Euclidean deformable-surface CAD studio that compiles 3D meshes, reference imagery, and dimensional constraints into executable crochet and textile stitch DSL programs with interactive 3D yarn simulation.
+              </p>
+            </div>
+            <div class="flagship-links">
+              <a class="btn btn-sm btn-primary" href="https://pattgen.com" rel="noopener">
+                <span>Visit pattgen.com</span>
+                <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="btn btn-sm btn-secondary" href="https://pattgen.com/create" rel="noopener">3D Studio (/create)</a>
+              <a class="btn btn-sm btn-secondary" href="https://pattgen.com/about" rel="noopener">About &amp; entity disclosure (/about)</a>
+              <a class="btn btn-sm btn-secondary" href="https://docs.pattgen.com" rel="noopener">Stitch reference</a>
+            </div>
+          </div>
+
+          <div class="spec-columns">
+            <div>
+              <h4 class="spec-item-title">Inverse 3D mesh-to-stitch compilation</h4>
+              <p class="spec-item-body">
+                Slices closed 3D surface geometry into discrete geodesic courses, allocates increases and decreases to match Gaussian curvature, and enforces topological round-to-round stitch bounds so every emitted instruction forms a valid closed manifold.
+              </p>
+              <div class="spec-mono-note">Euler genus grading &amp; discrete stitch DSL</div>
+            </div>
+            <div>
+              <h4 class="spec-item-title">Sub-second Position-Based Dynamics simulation</h4>
+              <p class="spec-item-body">
+                Evaluates compiled stitch graphs inside a deterministic 3D yarn relaxation solver before physical fabrication, catching structural puckering, twist drift, and open-seam defects directly in the browser viewport.
+              </p>
+              <div class="spec-mono-note">Interactive Three.js &amp; force-directed solver</div>
+            </div>
+            <div>
+              <h4 class="spec-item-title">Physical soft-goods &amp; deformable skins</h4>
+              <p class="spec-item-body">
+                Provides a programmatic foundation for custom amigurumi and knitwear engineering, compliant deformable soft-robotics outer skins, and tailored non-Euclidean woven composite preforms.
+              </p>
+              <div class="spec-mono-note">Step-by-step execution &amp; chart export</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="systems" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-index">02 / Production systems &amp; methodology</div>
+          <div>
+            <h2 class="section-heading">First-party platforms &amp; verification engineering</h2>
+            <p class="section-desc">
+              Alongside computational fabrication, Brewhub LLC builds production demand-intelligence interfaces, curated artisan commerce systems, and deterministic verification pipelines on serverless edge infrastructure.
+            </p>
+          </div>
+        </div>
+
+        <div class="systems-grid">
+          <article class="card">
+            <div>
+              <div class="card-header">
+                <h3 class="card-title">Trenzhub</h3>
+                <a class="card-url" href="https://trenzhub.com" rel="noopener">
+                  <span>trenzhub.com</span>
+                  <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+              <p class="card-body">
+                Search demand intelligence and breakout trend detection SaaS exposing authenticated REST endpoints (<code>/api/v1</code>) and a stateless Streamable HTTP Model Context Protocol server (<code>/mcp</code>) so engineering and research workflows can query historical and forecasted demand trajectories programmatically.
+              </p>
+            </div>
+            <div class="card-footer">REST API &amp; Streamable HTTP /mcp infrastructure</div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-header">
+                <h3 class="card-title">QUBZI</h3>
+                <a class="card-url" href="https://qubzi.com" rel="noopener">
+                  <span>qubzi.com</span>
+                  <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+              <p class="card-body">
+                Curated artisan commerce platform engineered for zero render-blocking edge delivery (<code>&lt;400 ms</code> TTFB) and backed by multi-stage multimodal catalog compliance verification across visual intellectual property, craft authenticity, and regulated biological material constraints.
+              </p>
+            </div>
+            <div class="card-footer">3,764-item production &amp; 500-item adversarial compliance suite</div>
+          </article>
+        </div>
+
+        <div id="methodology" class="methodology-card">
+          <div class="metrics-strip">
+            <div>
+              <div class="metric-label">Instrumented R&amp;D compute</div>
+              <div class="metric-figure">64.22B+</div>
+              <div class="metric-sub">tokens across compiler &amp; verification runs</div>
+            </div>
+            <div>
+              <div class="metric-label">Engineering trajectories</div>
+              <div class="metric-figure">4,584</div>
+              <div class="metric-sub">Codex threads · 988 automated review gates</div>
+            </div>
+            <div>
+              <div class="metric-label">Serverless edge data plane</div>
+              <div class="metric-figure">186</div>
+              <div class="metric-sub">sharded SQLite DBs · 33 RPC gateway workers</div>
+            </div>
+            <div>
+              <div class="metric-label">Multimodal compliance audits</div>
+              <div class="metric-figure">4,522</div>
+              <div class="metric-sub">image-verified items across 11 closed-loop rounds</div>
+            </div>
+          </div>
+          <p class="methodology-prose">
+            Brewhub LLC treats generative model outputs as untrusted intermediate proposals that must pass deterministic domain verifiers before deployment: closed-manifold Euler characteristic and stitch-ratio checks in 3D soft-goods compilation, four-level row and shadow-traffic parity audits across sharded database migrations, and two-stage adversarial verification in multimodal catalog screening.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="corporate" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-index">03 / Corporate record</div>
+          <div>
+            <h2 class="section-heading">Entity registration &amp; leadership</h2>
+            <p class="section-desc">
+              Verified corporate profile for enterprise partners, platform reviewers, and institutional correspondence.
+            </p>
+          </div>
+        </div>
+
+        <div class="registry-grid">
+          <div class="ledger" role="region" aria-label="Brewhub LLC corporate registration ledger">
+            <div class="ledger-row">
+              <div class="ledger-key">Legal entity name</div>
+              <div class="ledger-val"><strong>Brewhub LLC</strong> (Wyoming filing &amp; Schema.org legal name: <code>brewhub LLC</code>)</div>
+            </div>
+            <div class="ledger-row">
+              <div class="ledger-key">Corporate structure</div>
+              <div class="ledger-val">Single-Member Domestic Limited Liability Company</div>
+            </div>
+            <div class="ledger-row">
+              <div class="ledger-key">Jurisdiction &amp; formation</div>
+              <div class="ledger-val">State of Wyoming, United States · Formed June 28, 2024</div>
+            </div>
+            <div class="ledger-row">
+              <div class="ledger-key">Standing</div>
+              <div class="ledger-val">Active and in good standing (2026 Annual Report filed)</div>
+            </div>
+            <div class="ledger-row">
+              <div class="ledger-key">Principal office</div>
+              <div class="ledger-val">30 N Gould St Ste N, Sheridan, WY 82801, United States</div>
+            </div>
+            <div class="ledger-row">
+              <div class="ledger-key">Leadership</div>
+              <div class="ledger-val">Xianda Liu, Founder &amp; CEO</div>
+            </div>
+            <div class="ledger-row">
+              <div class="ledger-key">Flagship product anchor</div>
+              <div class="ledger-val"><a href="https://pattgen.com" rel="noopener">https://pattgen.com</a> (<a href="https://pattgen.com/about" rel="noopener">legal disclosure</a>)</div>
+            </div>
+          </div>
+
+          <aside class="contact-panel" aria-label="Direct corporate contact channels">
+            <div>
+              <h3 class="contact-title">Direct correspondence</h3>
+              <p class="contact-text">
+                For research partnerships, enterprise technical evaluations, and corporate verification inquiries regarding Brewhub LLC or PattGen.
+              </p>
+            </div>
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-role">Primary &amp; executive</span>
+                <a class="contact-mail" href="mailto:zed@zan.vc">zed@zan.vc</a>
+              </div>
+              <div class="contact-item">
+                <span class="contact-role">Engineering &amp; infrastructure</span>
+                <a class="contact-mail" href="mailto:x@zan.vc">x@zan.vc</a>
+              </div>
+              <div class="contact-item">
+                <span class="contact-role">PattGen product support</span>
+                <a class="contact-mail" href="mailto:supports@pattgen.com">supports@pattgen.com</a>
+              </div>
+            </div>
+            <div>
+              <a class="btn btn-sm btn-secondary" href="/llms.txt">Machine-readable profile (/llms.txt)</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="disambiguation">
+        <strong>Entity disambiguation:</strong> Brewhub LLC is an independent Wyoming software and computational fabrication R&amp;D company and is not affiliated with any beverage, brewing, or venture-fund entity.
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2024&ndash;2026 Brewhub LLC (brewhub LLC) &middot; 30 N Gould St Ste N, Sheridan, WY 82801, USA</div>
+        <div class="footer-links">
+          <a href="https://pattgen.com" rel="noopener">PattGen</a>
+          <a href="https://pattgen.com/about" rel="noopener">PattGen About</a>
+          <a href="https://pattgen.com/create" rel="noopener">PattGen Studio</a>
+          <a href="https://trenzhub.com" rel="noopener">Trenzhub</a>
+          <a href="https://qubzi.com" rel="noopener">QUBZI</a>
+          <a href="/llms.txt">llms.txt</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
